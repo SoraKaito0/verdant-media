@@ -18,9 +18,17 @@
       "title": "Featured",
       "image": "ads/posters/ad-03.png",
       "displaySeconds": 12
+    },
+    {
+      "id": "community-3fe7cbc7-b7f9-4dfc-bbd3-6323caff1917",
+      "enabled": true,
+      "label": "COMMUNITY",
+      "title": "Community advertisement",
+      "image": "ads/posters/ad-04.png",
+      "displaySeconds": 12
     }
   ],
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "ignoredImages": [
     "ads/posters/ad-01.png"
   ]
